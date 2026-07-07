@@ -1,0 +1,5 @@
+# DRM
+ro.netflix.bsp_rev=Q660-13149-1
+
+# Media
+media.settings.xml=/vendor/etc/media_profiles_vendor.xml
