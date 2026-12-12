@@ -1,0 +1,6 @@
+[
+  {
+    "repository": "android_kernel_eebbk_sdm660-4.19",
+    "target_path": "kernel/eebbk/sdm660"
+  }
+]
