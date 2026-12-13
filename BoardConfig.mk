@@ -7,7 +7,7 @@
 # Inherit the proprietary files
 include vendor/EEBBK/H7000/BoardConfigVendor.mk
 
-DEVICE_PATH := device/eebbk/H7000
+DEVICE_PATH := device/EEBBK/H7000
 
 BUILD_BROKEN_ELF_PREBUILT_PRODUCT_COPY_FILES := true
 
@@ -53,9 +53,6 @@ TARGET_SCREEN_WIDTH := 1600
 
 # DRM
 TARGET_ENABLE_MEDIADRM_64 := true
-
-# DT2W
-TARGET_TAP_TO_WAKE_NODE := "/sys/touchpanel/double_tap"
 
 # Filesystem
 TARGET_FS_CONFIG_GEN := $(DEVICE_PATH)/config.fs
@@ -134,7 +131,7 @@ TARGET_USERIMAGES_USE_F2FS := true
 TARGET_RECOVERY_FSTAB := $(DEVICE_PATH)/init/fstab.qcom
 
 # Security patch level
-VENDOR_SECURITY_PATCH := 2020-12-05
+VENDOR_SECURITY_PATCH := 2018-12-05
 
 # Sepolicy
 include device/qcom/sepolicy-legacy-um/SEPolicy.mk
