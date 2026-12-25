@@ -13,22 +13,8 @@ prebuilt_etc {
 }
 
 prebuilt_etc {
-    name: "init.msm.usb.configfs.rc",
-    src: "init.msm.usb.configfs.rc",
-    sub_dir: "init/hw",
-    vendor: true,
-}
-
-prebuilt_etc {
     name: "init.qcom.rc",
     src: "init.qcom.rc",
-    sub_dir: "init/hw",
-    vendor: true,
-}
-
-prebuilt_etc {
-    name: "init.qcom.usb.rc",
-    src: "init.qcom.usb.rc",
     sub_dir: "init/hw",
     vendor: true,
 }
@@ -51,13 +37,6 @@ prebuilt_etc {
     name: "ueventd.qcom.rc",
     filename: "ueventd.rc",
     src: "ueventd.qcom.rc",
-    vendor: true,
-}
-
-prebuilt_etc {
-    name: "init.ssr_wifi.rc",
-    src: "init.ssr_wifi.rc",
-    sub_dir: "init",
     vendor: true,
 }
 
@@ -92,25 +71,7 @@ sh_binary {
 }
 
 sh_binary {
-    name: "init.qcom.usb.sh",
-    src: "init.qcom.usb.sh",
-    vendor: true,
-}
-
-sh_binary {
     name: "init.qti.qseecomd.sh",
     src: "init.qti.qseecomd.sh",
-    vendor: true,
-}
-
-sh_binary {
-    name: "ssr_setup.sh",
-    src: "ssr_setup.sh",
-    vendor: true,
-}
-
-sh_binary {
-    name: "wifi_kick.sh",
-    src: "wifi_kick.sh",
     vendor: true,
 }

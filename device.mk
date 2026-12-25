@@ -216,10 +216,7 @@ PRODUCT_PACKAGES += \
 	init.qcom.early_boot.sh \
 	init.qcom.post_boot.sh \
 	init.qcom.sh \
-	init.qti.qseecomd.sh \
-	init.ssr_wifi.rc \
-	ssr_setup.sh \
-	wifi_kick.sh
+	init.qti.qseecomd.sh
 
 PRODUCT_PACKAGES += \
     init.qcom.rc \
