@@ -82,7 +82,7 @@ BOARD_KERNEL_IMAGE_NAME := Image.gz-dtb
 TARGET_KERNEL_SOURCE := kernel/eebbk/sdm660
 TARGET_KERNEL_CONFIG := \
     vendor/sdm660-perf_defconfig \
-    vendor/eebbk/common.config \
+    vendor/eebbk/sdm660-common.config \
     vendor/eebbk/H7000.config
 TARGET_KERNEL_VERSION := 4.19
 
